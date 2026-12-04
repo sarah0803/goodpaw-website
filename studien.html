@@ -75,9 +75,10 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 .brand img{width:40px;height:40px;object-fit:contain}
 .brand span{font-family:var(--display);letter-spacing:.32em;font-size:1.05rem;color:var(--gold-bright);padding-left:.32em}
 nav.main{display:flex;gap:1.6rem;flex-wrap:wrap;justify-content:flex-end;align-items:center}
-nav.main a{text-decoration:none;font-size:.9rem;letter-spacing:.06em;color:var(--cream);font-weight:400;padding-bottom:2px;border-bottom:1px solid transparent}
-nav.main a:hover{color:var(--gold-bright)}
-nav.main a[aria-current="page"]{color:var(--gold-bright);border-bottom-color:var(--gold)}
+nav.main a{text-decoration:none;font-size:.9rem;letter-spacing:.06em;color:#fff;font-weight:400;padding-bottom:2px;border-bottom:1px solid transparent}
+nav.main a[aria-current="page"]{color:#fff;border-bottom-color:var(--gold)}
+/* Menüpunkte weiß, beim Drüberfahren/Antippen gold (Sarah 04.12.2026) */
+nav.main a:not(.wl):hover,nav.main a:not(.wl):active,nav.main a:not(.wl):focus-visible{color:var(--gold-bright)}
 nav.main a.wl{border:1px solid var(--terra);background:var(--terra);color:var(--cream);padding:.45rem .9rem;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
 @media (max-width:760px){header.top .wrap{flex-wrap:wrap;row-gap:.4rem}nav.main{width:100%;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:1.1rem;padding-bottom:.3rem;scrollbar-width:none}nav.main::-webkit-scrollbar{display:none}nav.main a{white-space:nowrap;font-size:.84rem}nav.main a.wl{padding:.3rem .7rem}}
 
@@ -228,8 +229,8 @@ ol.promise{padding:0;margin:2rem 0 0;list-style:none;counter-reset:p;max-width:7
 footer{background:var(--green-deep);padding-block:2.4rem;font-size:.95rem;border-top:1px solid color-mix(in srgb,var(--gold) 28%,transparent);color:var(--cream)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.2rem;align-items:center}
 footer .links{display:flex;gap:1.4rem;flex-wrap:wrap}
-footer a{text-decoration:none}
-footer a:hover{color:var(--gold-bright)}
+footer a{text-decoration:none;color:#fff}
+footer a:hover,footer a:active,footer a:focus-visible{color:var(--gold-bright)}
 footer .draft{color:var(--gold);letter-spacing:.1em;text-transform:uppercase;font-size:.7rem;flex-basis:100%}
 @media (prefers-reduced-motion:no-preference){.hero .mark,.hero h1,.hero .kicker,.hero .motto,.hero .sub,.hero .cta{animation:rise .8s ease-out both}.hero h1{animation-delay:.1s}.hero .motto{animation-delay:.2s}.hero .sub,.hero .cta{animation-delay:.3s}@keyframes rise{from{opacity:.001;transform:translateY(8px)}to{opacity:1;transform:none}}}
 </style>
