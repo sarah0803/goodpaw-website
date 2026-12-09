@@ -576,8 +576,11 @@ ul.pl li{margin-bottom:.4rem}
   </div>
 </footer>
 <script>
-/* Rastposition am Abschnittsende nur für Abschnitte, die höher als der Bildschirm sind (04.12., Rico) */
-(function(){function f(){var h=document.querySelector('header.top');var hh=h?h.offsetHeight:120;document.querySelectorAll('.chapter').forEach(function(s){var w=s.querySelector(':scope>.wrap');if(!w)return;w.style.scrollSnapAlign=(s.offsetHeight>innerHeight-hh+2)?'end':'none'})}addEventListener('resize',f);addEventListener('load',f);f()})();
+/* Rastposition am Abschnittsende nur für Abschnitte, die höher als der Bildschirm sind (04.12., Rico).
+   09.12.: läuft auch beim Auf-/Zuklappen von Fragen (toggle) und bei jeder Größenänderung eines Abschnitts;
+   ist ein Abschnitt höher als 1,6 Bildschirme (z. B. viele offene Fragen), rastet die Seite nur noch weich ein,
+   sonst wäre die Mitte des Abschnitts nicht erreichbar. */
+(function(){function f(){var h=document.querySelector('header.top');var hh=h?h.offsetHeight:120;var vh=innerHeight-hh;var tall=false;document.querySelectorAll('.chapter').forEach(function(s){var w=s.querySelector(':scope>.wrap');if(!w)return;w.style.scrollSnapAlign=(s.offsetHeight>vh+2)?'end':'none';if(s.offsetHeight>vh*1.6)tall=true});document.documentElement.style.scrollSnapType=tall?'y proximity':''}addEventListener('resize',f);addEventListener('load',f);document.addEventListener('toggle',f,true);if(window.ResizeObserver){var ro=new ResizeObserver(f);document.querySelectorAll('.chapter').forEach(function(s){ro.observe(s)})}f()})();
 </script>
 </body>
 </html>
