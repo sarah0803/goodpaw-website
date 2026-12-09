@@ -225,6 +225,12 @@ ol.promise{padding:0;margin:2rem 0 0;list-style:none;counter-reset:p;max-width:7
 .wait form{display:grid;grid-template-columns:1fr auto;gap:.8rem;margin-top:1.8rem;max-width:560px}
 .wait input{font:inherit;font-size:1rem;padding:.9rem .2rem;border:0;border-bottom:1px solid var(--gold);background:transparent;color:var(--cream);min-width:0;border-radius:0}
 .wait input::placeholder{color:color-mix(in srgb,var(--cream) 55%,transparent)}
+.wait .choice{grid-column:1/-1;border:0;padding:0;margin:.2rem 0 0;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;font-size:.95rem;color:var(--cream)}
+.wait .choice legend{padding:0;margin-bottom:.5rem;width:100%;color:color-mix(in srgb,var(--cream) 80%,transparent)}
+.wait .choice label{display:inline-flex;align-items:center;gap:.45rem;cursor:pointer}
+.wait .choice input{width:1.05rem;height:1.05rem;margin:0;padding:0;border:0;accent-color:var(--gold);min-width:0}
+.wait .choice small{font-size:.85rem;color:color-mix(in srgb,var(--cream) 65%,transparent)}
+.wait .choice .unpick{font:inherit;font-size:.82rem;background:none;border:0;padding:0;color:color-mix(in srgb,var(--cream) 65%,transparent);text-decoration:underline;cursor:pointer}
 .wait .note{margin-top:1rem;font-size:.95rem;max-width:60ch}
 .wait .ok{margin-top:1rem;color:var(--gold-bright)}
 @media (max-width:520px){.wait form{grid-template-columns:1fr}}

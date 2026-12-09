@@ -225,6 +225,12 @@ ol.promise{padding:0;margin:2rem 0 0;list-style:none;counter-reset:p;max-width:7
 .wait form{display:grid;grid-template-columns:1fr auto;gap:.8rem;margin-top:1.8rem;max-width:560px}
 .wait input{font:inherit;font-size:1rem;padding:.9rem .2rem;border:0;border-bottom:1px solid var(--gold);background:transparent;color:var(--cream);min-width:0;border-radius:0}
 .wait input::placeholder{color:color-mix(in srgb,var(--cream) 55%,transparent)}
+.wait .choice{grid-column:1/-1;border:0;padding:0;margin:.2rem 0 0;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;font-size:.95rem;color:var(--cream)}
+.wait .choice legend{padding:0;margin-bottom:.5rem;width:100%;color:color-mix(in srgb,var(--cream) 80%,transparent)}
+.wait .choice label{display:inline-flex;align-items:center;gap:.45rem;cursor:pointer}
+.wait .choice input{width:1.05rem;height:1.05rem;margin:0;padding:0;border:0;accent-color:var(--gold);min-width:0}
+.wait .choice small{font-size:.85rem;color:color-mix(in srgb,var(--cream) 65%,transparent)}
+.wait .choice .unpick{font:inherit;font-size:.82rem;background:none;border:0;padding:0;color:color-mix(in srgb,var(--cream) 65%,transparent);text-decoration:underline;cursor:pointer}
 .wait .note{margin-top:1rem;font-size:.95rem;max-width:60ch}
 .wait .ok{margin-top:1rem;color:var(--gold-bright)}
 @media (max-width:520px){.wait form{grid-template-columns:1fr}}
@@ -458,6 +464,12 @@ th{border-bottom-color:var(--terra)}
         <input type="hidden" name="locale" value="de">
         <input type="hidden" name="html_type" value="simple">
         <button class="btn solid" type="submit">Eintragen</button>
+        <fieldset class="choice">
+          <legend>Testhund werden? Freiwillig, Details fragen wir später.</legend>
+          <label><input type="radio" name="TESTHUND" value="1"> Geschmackstest <small>(30 Hunde, Napf gegen Napf)</small></label>
+          <label><input type="radio" name="TESTHUND" value="2"> Umstellung <small>(5 Hunde, vier Wochen)</small></label>
+          <button type="button" class="unpick" hidden aria-label="Auswahl entfernen">Auswahl entfernen</button>
+        </fieldset>
       </form>
       <p class="ok" id="waitOk" hidden></p>
       <p class="note">Du bekommst eine Bestätigungsmail und bist erst nach dem Klick darauf eingetragen (Double-Opt-in). Abmelden geht jederzeit über den Link in jeder Mail. Details in der <a href="datenschutz.html">Datenschutzerklärung</a>. Oder einfach per Mail an <a href="mailto:hallo@goodpaw.de?subject=Warteliste">hallo@goodpaw.de</a>.</p>
@@ -484,7 +496,9 @@ th{border-bottom-color:var(--terra)}
 
 <script>
 (function(){
-  var f=document.getElementById("waitForm"),ok=document.getElementById("waitOk"),btn=f.querySelector("button");
+  var f=document.getElementById("waitForm"),ok=document.getElementById("waitOk"),btn=f.querySelector("button[type=submit]");
+  var un=f.querySelector(".unpick");f.addEventListener("change",function(){un.hidden=!f.querySelector("[name=TESTHUND]:checked")});
+  un.addEventListener("click",function(){f.querySelectorAll("[name=TESTHUND]").forEach(function(r){r.checked=false});un.hidden=true});
   f.addEventListener("submit",function(e){
     e.preventDefault();
     var inp=document.getElementById("email"),m=inp.value.trim();
