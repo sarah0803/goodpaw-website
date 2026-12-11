@@ -222,6 +222,10 @@ ol.promise{padding:0;margin:2rem 0 0;list-style:none;counter-reset:p;max-width:7
 .artnav{margin-top:3rem;padding-top:1.4rem;border-top:1px solid color-mix(in srgb,var(--green) 30%,transparent);display:flex;gap:.8rem;flex-wrap:wrap}
 
 /* Warteliste */
+.give{margin:1.6rem 0 2.4rem;max-width:62ch;padding:1.2rem 1.4rem;border-left:3px solid var(--terra);background:rgba(255,255,255,.28)}
+.give h3{margin:0 0 .6rem;font-size:1.15rem;color:var(--green)}
+.give p{margin:0 0 .6rem;font-size:.98rem}
+.give b{color:var(--terra)}
 .wait form{display:grid;grid-template-columns:1fr auto;gap:.8rem;margin-top:1.8rem;max-width:560px}
 .wait input{font:inherit;font-size:1rem;padding:.9rem .2rem;border:0;border-bottom:1px solid var(--gold);background:transparent;color:var(--cream);min-width:0;border-radius:0}
 .wait input::placeholder{color:color-mix(in srgb,var(--cream) 55%,transparent)}
@@ -284,7 +288,9 @@ footer a{color:#f2b9a0}
 @media (max-width:900px){.hero .dogs{margin-left:0}}
 .wait input{color:var(--ink);border-bottom:1px solid var(--green)}
 .wait input::placeholder{color:#7a6459}
-.wait label,.wait .hint,.wait small{color:var(--ink)}
+.wait label,.wait .hint{color:var(--ink)}
+.wait .choice{color:var(--ink)}
+.wait .choice legend,.wait .choice small,.wait .choice .unpick{color:var(--terra)}
 
 .hero .mark{background:var(--green);border-radius:50%;padding:6px;box-sizing:border-box;box-shadow:0 10px 24px -12px rgba(20,40,30,.5)}
 a{color:var(--terra)}
@@ -442,6 +448,11 @@ th{border-bottom-color:var(--terra)}
     <div class="side"><div class="n">II</div><div class="w">Weiterlesen</div><div class="l"></div></div>
     <div>
       <h2 class="t">Alles, was wir wissen, steht hier. Auch das, was wir nicht wissen.</h2>
+      <div class="give">
+        <h3>Was wir vom Umsatz abgeben.</h3>
+        <p><b>1 % vom Umsatz</b> geht an den Tierschutz, vom Umsatz, nicht vom Gewinn, also ab dem ersten verkauften Sack. Welche Organisation es wird, ist gerade in der Auswahl. Sobald die Zusage da ist, steht sie hier.</p>
+        <p><b>Futter, das wir nicht mehr verkaufen</b>, zum Beispiel kurz vor dem Mindesthaltbarkeitsdatum oder aus Probeläufen, wird nicht entsorgt, sondern an deutsche Tierheime gespendet.</p>
+      </div>
       <div class="pages">
         <a href="futter.html"><span class="k">Das Futter</span><p>Die Zutaten, fünf Versprechen, der Preis pro Tag für deinen Hund und der 14-Tage-Umstellungsplan.</p><span class="go">Zur Seite →</span></a>
         <a href="ratgeber.html"><span class="k">Ratgeber</span><p>Verständlich geschriebene Artikel zur pflanzlichen Hundeernährung, jede Aussage mit Quelle.</p><span class="go">Zum Ratgeber →</span></a>
