@@ -225,6 +225,11 @@ ol.promise{padding:0;margin:2rem 0 0;list-style:none;counter-reset:p;max-width:7
 .give h3{margin:0 0 .6rem;font-size:1.15rem;color:var(--green)}
 .give p{margin:0 0 .6rem;font-size:.98rem}
 .give b{color:var(--terra)}
+/* Spendenhinweis im Hero (14.12., Sarah: „relativ zu Anfang“) */
+.hero .pledge{margin-top:1.6rem;max-width:50ch;font-size:.98rem;line-height:1.5;padding:.6rem 1rem;border-left:3px solid var(--terra);background:rgba(255,255,255,.4);color:var(--ink)}
+.hero .pledge b{color:var(--terra)}
+.hero .pledge a{color:var(--terra);font-weight:500;white-space:nowrap}
+.give{scroll-margin-top:110px}
 .wait form{display:grid;grid-template-columns:1fr auto;gap:.8rem;margin-top:1.8rem;max-width:560px}
 .wait input{font:inherit;font-size:1rem;padding:.9rem .2rem;border:0;border-bottom:1px solid var(--gold);background:transparent;color:var(--cream);min-width:0;border-radius:0}
 .wait input::placeholder{color:color-mix(in srgb,var(--cream) 55%,transparent)}
@@ -244,7 +249,7 @@ footer .links{display:flex;gap:1.4rem;flex-wrap:wrap}
 footer a{text-decoration:none}
 footer a:hover{color:var(--gold-bright)}
 footer .draft{color:var(--gold);letter-spacing:.1em;text-transform:uppercase;font-size:.7rem;flex-basis:100%}
-@media (prefers-reduced-motion:no-preference){.hero .mark,.hero h1,.hero .kicker,.hero .motto,.hero .sub,.hero .cta{animation:rise .8s ease-out both}.hero h1{animation-delay:.1s}.hero .motto{animation-delay:.2s}.hero .sub,.hero .cta{animation-delay:.3s}@keyframes rise{from{opacity:.001;transform:translateY(8px)}to{opacity:1;transform:none}}}
+@media (prefers-reduced-motion:no-preference){.hero .mark,.hero h1,.hero .kicker,.hero .motto,.hero .sub,.hero .cta,.hero .pledge{animation:rise .8s ease-out both}.hero h1{animation-delay:.1s}.hero .motto{animation-delay:.2s}.hero .sub,.hero .cta{animation-delay:.3s}.hero .pledge{animation-delay:.4s}@keyframes rise{from{opacity:.001;transform:translateY(8px)}to{opacity:1;transform:none}}}
 
 /* === Farbvariante Rico 04.12.2026: Sand als Hauptfarbe, helleres Waldgrün in Details, Burgunder als Akzent === */
 :root{--green:#174536;--green-deep:#103227;--green-soft:#225846;--terra:#c0623f;--terra-deep:#a04f31;--sand:#faf4ef;--sand-deep:#f3e6dc;--cream:#fdfaf7}

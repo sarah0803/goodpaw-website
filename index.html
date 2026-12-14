@@ -226,6 +226,11 @@ ol.promise{padding:0;margin:2rem 0 0;list-style:none;counter-reset:p;max-width:7
 .give h3{margin:0 0 .6rem;font-size:1.15rem;color:var(--green)}
 .give p{margin:0 0 .6rem;font-size:.98rem}
 .give b{color:var(--terra)}
+/* Spendenhinweis im Hero (14.12., Sarah: „relativ zu Anfang“) */
+.hero .pledge{margin-top:1.6rem;max-width:50ch;font-size:.98rem;line-height:1.5;padding:.6rem 1rem;border-left:3px solid var(--terra);background:rgba(255,255,255,.4);color:var(--ink)}
+.hero .pledge b{color:var(--terra)}
+.hero .pledge a{color:var(--terra);font-weight:500;white-space:nowrap}
+.give{scroll-margin-top:110px}
 .wait form{display:grid;grid-template-columns:1fr auto;gap:.8rem;margin-top:1.8rem;max-width:560px}
 .wait input{font:inherit;font-size:1rem;padding:.9rem .2rem;border:0;border-bottom:1px solid var(--gold);background:transparent;color:var(--cream);min-width:0;border-radius:0}
 .wait input::placeholder{color:color-mix(in srgb,var(--cream) 55%,transparent)}
@@ -245,7 +250,7 @@ footer .links{display:flex;gap:1.4rem;flex-wrap:wrap}
 footer a{text-decoration:none}
 footer a:hover{color:var(--gold-bright)}
 footer .draft{color:var(--gold);letter-spacing:.1em;text-transform:uppercase;font-size:.7rem;flex-basis:100%}
-@media (prefers-reduced-motion:no-preference){.hero .mark,.hero h1,.hero .kicker,.hero .motto,.hero .sub,.hero .cta{animation:rise .8s ease-out both}.hero h1{animation-delay:.1s}.hero .motto{animation-delay:.2s}.hero .sub,.hero .cta{animation-delay:.3s}@keyframes rise{from{opacity:.001;transform:translateY(8px)}to{opacity:1;transform:none}}}
+@media (prefers-reduced-motion:no-preference){.hero .mark,.hero h1,.hero .kicker,.hero .motto,.hero .sub,.hero .cta,.hero .pledge{animation:rise .8s ease-out both}.hero h1{animation-delay:.1s}.hero .motto{animation-delay:.2s}.hero .sub,.hero .cta{animation-delay:.3s}.hero .pledge{animation-delay:.4s}@keyframes rise{from{opacity:.001;transform:translateY(8px)}to{opacity:1;transform:none}}}
 
 /* === Farbvariante Rico 04.12.2026: Sand als Hauptfarbe, helleres Waldgrün in Details, Burgunder als Akzent === */
 :root{--green:#174536;--green-deep:#103227;--green-soft:#225846;--terra:#c0623f;--terra-deep:#a04f31;--sand:#faf4ef;--sand-deep:#f3e6dc;--cream:#fdfaf7}
@@ -378,6 +383,7 @@ th{border-bottom-color:var(--terra)}
       <p class="motto">Gutes Futter. Ganz ohne Tier.</p>
       <p class="sub">Gebackenes Trockenfutter aus Knollen, Vollkorn und Saaten, ganz ohne Hülsenfrüchte. Keine Erbsen, kein Soja, keine Lupine, denn die gären im Hundedarm und sorgen für Blähungen und große Haufen. Jede Charge im Labor geprüft, die Analyse steht online.</p>
       <div class="cta"><a class="btn solid" href="#warteliste">Auf die Warteliste</a><a class="btn" href="futter.html">Was drin ist</a></div>
+      <p class="pledge"><b>1 % vom Umsatz</b> geht an den Tierschutz in Albanien, für die Straßenhunde dort. Ab dem ersten verkauften Sack. <a href="#spende">Mehr dazu</a></p>
     </div>
     <figure class="dogs">
       <img src="assets/hunde.webp" alt="Zwei Hunde sitzen nebeneinander und schauen in die Kamera, ein braun-weißer und ein weißer" width="1233" height="800">
@@ -448,9 +454,9 @@ th{border-bottom-color:var(--terra)}
     <div class="side"><div class="n">II</div><div class="w">Weiterlesen</div><div class="l"></div></div>
     <div>
       <h2 class="t">Alles, was wir wissen, steht hier. Auch das, was wir nicht wissen.</h2>
-      <div class="give">
+      <div class="give" id="spende">
         <h3>Was wir vom Umsatz abgeben.</h3>
-        <p><b>1 % vom Umsatz</b> geht an den Tierschutz, vom Umsatz, nicht vom Gewinn, also ab dem ersten verkauften Sack. Welche Organisation es wird, ist gerade in der Auswahl. Sobald die Zusage da ist, steht sie hier.</p>
+        <p><b>1 % vom Umsatz</b> geht an den Tierschutz in Albanien, für die Straßenhunde dort. Vom Umsatz, nicht vom Gewinn, also ab dem ersten verkauften Sack. Mit welcher Organisation, klären wir gerade. Sobald die Zusage da ist, steht sie hier.</p>
         <p><b>Futter, das wir nicht mehr verkaufen</b>, zum Beispiel kurz vor dem Mindesthaltbarkeitsdatum oder aus Probeläufen, wird nicht entsorgt, sondern an deutsche Tierheime gespendet.</p>
       </div>
       <div class="pages">
