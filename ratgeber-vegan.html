@@ -11,14 +11,14 @@
 <meta property="og:title" content="Kann ein Hund vegan leben? Was die Forschung bis 2026 weiß · GOODPAW">
 <meta property="og:description" content="Stärke-Gene, Nährstoffe statt Zutaten, kontrollierte Studien, Halterumfragen ehrlich eingeordnet, Positionen der Tierärzteverbände. Mit 19 Quellen.">
 <meta property="og:url" content="https://goodpaw.de/ratgeber-vegan.html">
-<meta property="og:image" content="https://goodpaw.de/assets/og-goodpaw.jpg">
+<meta property="og:image" content="https://goodpaw.de/assets/og-goodpaw.jpg?v=2">
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="GOODPAW">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" href="assets/favicon-192.png" type="image/png" sizes="192x192">
-<link rel="icon" href="assets/favicon-512.png" type="image/png" sizes="512x512">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="icon" href="assets/favicon-192.png?v=2" type="image/png" sizes="192x192">
+<link rel="icon" href="assets/favicon-512.png?v=2" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
 <meta name="theme-color" content="#174536">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Kann ein Hund vegan leben? Was die Forschung bis 2026 wirklich weiß", "datePublished": "2026-11-19", "dateModified": "2026-11-19", "inLanguage": "de", "author": {"@type": "Organization", "name": "GOODPAW", "url": "https://goodpaw.de/", "logo": "https://goodpaw.de/assets/logo-sitting-sm.png"}, "publisher": {"@type": "Organization", "name": "GOODPAW", "url": "https://goodpaw.de/", "logo": "https://goodpaw.de/assets/logo-sitting-sm.png"}, "mainEntityOfPage": "https://goodpaw.de/ratgeber-vegan.html", "description": "Stärke-Gene, Nährstoffe statt Zutaten, kontrollierte Studien, Halterumfragen ehrlich eingeordnet, Positionen der Tierärzteverbände. Mit 19 Quellen."}</script>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
@@ -465,18 +465,25 @@ header.top .menu{display:none}
   /* Fußzeile: zwei Spalten mit großen Tippflächen */
   footer .links{display:grid;grid-template-columns:1fr 1fr;gap:0 1.4rem;width:100%}
   footer .links a{padding:.6rem 0;min-height:44px}
-  footer .brand span{font-size:1rem!important}
   footer .draft{font-size:.82rem;letter-spacing:.04em;text-transform:none;line-height:1.5}
 }
 /* Handy quer: Kopfleiste scrollt mit, kein Einrasten */
 @media (max-height:500px){header.top{position:static}html,html:has(section.hero),html:has(section.pagehead){scroll-snap-type:none}.hero,.nchk-sec,.chapter,.pagehead{min-height:0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Logo seit 16.12.2026: Kreis und Schriftzug als Einheit, Kreis = 2,44 × Höhe der Großbuchstaben, Schrift ohne Sperrung.
+   Bildschriften: tools/logo_kraeftig.py. Steht ganz am Ende, damit frühere .brand-Regeln es nicht überschreiben. */
+.brand,header.top .brand{gap:calc(var(--lg)*.17);--lg:68px}
+.brand img,header.top .brand img{width:var(--lg);height:var(--lg);background:none;padding:0;border-radius:0}
+.brand span,header.top .brand span,footer .brand span{font-size:calc(var(--lg)*.585);letter-spacing:0;padding-left:0;line-height:1}
+footer .brand{--lg:44px}
+@media (max-width:1120px){header.top .brand{--lg:56px}}
+@media (max-width:600px){header.top .brand{--lg:50px}}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/logo-sitting-sm.png" alt="GOODPAW Emblem: Hund in goldener Linie"><span>GOODPAW</span></a>
+    <a class="brand" href="index.html"><img src="assets/logo-sitting-sm.png?v=2" alt="GOODPAW Emblem: Hund in goldener Linie"><span>GOODPAW</span></a>
     <button class="menu" type="button" aria-expanded="false" aria-controls="hauptmenue" aria-label="Menü"><i></i><i></i><i></i></button>
     <nav class="main" id="hauptmenue" aria-label="Seiten">
       <a data-page="index" href="index.html">Start</a><a data-page="futter" href="futter.html">Das Futter</a><a data-page="tierschutz" href="tierschutz.html">Tierschutz</a><a data-page="ratgeber" aria-current="page" href="ratgeber.html">Ratgeber</a><a data-page="studien" href="studien.html">Studien</a><a data-page="fragen" href="fragen.html">Fragen</a><a data-page="ueber-uns" href="ueber-uns.html">Über uns</a><a class="wl" href="index.html#warteliste">Warteliste</a>
@@ -576,7 +583,7 @@ header.top .menu{display:none}
 
 <footer>
   <div class="wrap">
-    <div class="brand"><img src="assets/logo-sitting-sm.png" alt="" style="width:26px;height:26px"><span style="font-size:.8rem">GOODPAW</span></div>
+    <div class="brand"><img src="assets/logo-sitting-sm.png?v=2" alt=""><span>GOODPAW</span></div>
     <div class="links"><a href="index.html">Start</a><a href="futter.html">Das Futter</a><a href="tierschutz.html">Tierschutz</a><a href="ratgeber.html">Ratgeber</a><a href="studien.html">Studienlage</a><a href="fragen.html">Fragen</a><a href="ueber-uns.html">Über uns</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
     <p class="draft">Entwurf vom 20.11.2026 · Seite im Aufbau, noch kein Shop · gepunktet unterstrichen = wird noch ergänzt</p>
   </div>
